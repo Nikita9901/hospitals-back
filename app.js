@@ -22,7 +22,7 @@ app.use(express.static(path.join(__dirname, 'public')));
 // Подключаем роуты
 app.use('/api', indexRouter);
 
-app.use('/users', authMiddleware, usersRouter);
-app.use('/auth', authRouter);
+app.use('/api/users', authMiddleware, usersRouter);
+app.use('/api/auth', authRouter);
 
 module.exports = app;
