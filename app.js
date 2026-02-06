@@ -20,7 +20,7 @@ app.use(cookieParser());
 app.use(express.static(path.join(__dirname, 'public')));
 
 // Подключаем роуты
-app.use('/', indexRouter);
+app.use('/api', indexRouter);
 
 app.use('/users', authMiddleware, usersRouter);
 app.use('/auth', authRouter);
